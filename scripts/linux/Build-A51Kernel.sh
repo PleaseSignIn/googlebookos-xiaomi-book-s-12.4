@@ -181,11 +181,11 @@ SC=scripts/config
 $SC --file .config --set-str LOCALVERSION "-a51-android1"
 $SC --file .config --disable LOCALVERSION_AUTO
 # --- core platform must be built in for bring-up ---
-# KernelSU-Next needs the private "manual hook" kernel integration that is not
-# part of the public GooglebookOS baseline patch and not needed for hardware
-# bring-up; leaving it on aborts drivers/kernelsu with "No hooks were defined".
-$SC --file .config --disable KSU
-$SC --file .config --disable KSU_MANUAL_HOOK
+# KernelSU-Next v3.4.2 source is applied by scripts/linux/Apply-A51KsuNext.py
+# (Build-A51KsuKernel.sh runs it before this script). The upstream baseline
+# patch ships an older KSU driver without hooks; enable KSU only after the
+# KernelSU-Next replacement has been applied.
+$SC --file .config --enable KSU
 # Surface-only SPI-HID driver (Book S uses I2C-HID) fails clang-21 -Wint-conversion
 $SC --file .config --disable SPI_HID
 $SC --file .config --enable ARCH_QCOM

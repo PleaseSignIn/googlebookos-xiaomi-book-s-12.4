@@ -1,0 +1,119 @@
+# Append/merge into /data/adb/device_faker/config/config.toml.
+# Device Faker GFX v1.7.0+; restart the target app after editing (hot reload).
+# Covers Genshin Impact and Honkai: Star Rail (CN + global packages).
+
+[[apps]]
+package = "com.miHoYo.Yuanshen"
+manufacturer = "OnePlus"
+brand = "OnePlus"
+marketname = "OnePlus 15"
+model = "PLK110"
+device = "OP60FFL1"
+product = "PLK110"
+name = "PLK110"
+fingerprint = "OnePlus/PLK110/OP60FFL1:16/BP2A.250605.015/B.15d779e_af8764_af8093:user/release-keys"
+build_id = "BP2A.250605.015"
+android_version = "16"
+sdk_int = 36
+gpu_renderer = "Adreno (TM) 840"
+gpu_vendor = "Qualcomm"
+gpu_vendor_id = "0x5143"
+gpu_device_id = "0x44030000"
+gpu_gl_version = "OpenGL ES 3.2 V@0840.0"
+force_denylist_unmount = true
+companion_resetprop = true
+
+[apps.custom_props]
+"ro.boot.verifiedbootstate" = "green"
+"ro.boot.flash.locked" = "1"
+"ro.boot.vbmeta.device_state" = "locked"
+"ro.boot.veritymode" = "enforcing"
+"ro.debuggable" = "0"
+"ro.secure" = "1"
+
+[[apps]]
+package = "com.miHoYo.GenshinImpact"
+manufacturer = "OnePlus"
+brand = "OnePlus"
+marketname = "OnePlus 15"
+model = "PLK110"
+device = "OP60FFL1"
+product = "PLK110"
+name = "PLK110"
+fingerprint = "OnePlus/PLK110/OP60FFL1:16/BP2A.250605.015/B.15d779e_af8764_af8093:user/release-keys"
+build_id = "BP2A.250605.015"
+android_version = "16"
+sdk_int = 36
+gpu_renderer = "Adreno (TM) 840"
+gpu_vendor = "Qualcomm"
+gpu_vendor_id = "0x5143"
+gpu_device_id = "0x44030000"
+gpu_gl_version = "OpenGL ES 3.2 V@0840.0"
+force_denylist_unmount = true
+companion_resetprop = true
+
+[apps.custom_props]
+"ro.boot.verifiedbootstate" = "green"
+"ro.boot.flash.locked" = "1"
+"ro.boot.vbmeta.device_state" = "locked"
+"ro.boot.veritymode" = "enforcing"
+"ro.debuggable" = "0"
+"ro.secure" = "1"
+
+[[apps]]
+package = "com.miHoYo.hkrpg"
+manufacturer = "OnePlus"
+brand = "OnePlus"
+marketname = "OnePlus 15"
+model = "PLK110"
+device = "OP60FFL1"
+product = "PLK110"
+name = "PLK110"
+fingerprint = "OnePlus/PLK110/OP60FFL1:16/BP2A.250605.015/B.15d779e_af8764_af8093:user/release-keys"
+build_id = "BP2A.250605.015"
+android_version = "16"
+sdk_int = 36
+gpu_renderer = "Adreno (TM) 840"
+gpu_vendor = "Qualcomm"
+gpu_vendor_id = "0x5143"
+gpu_device_id = "0x44030000"
+gpu_gl_version = "OpenGL ES 3.2 V@0840.0"
+force_denylist_unmount = true
+companion_resetprop = true
+
+[apps.custom_props]
+"ro.boot.verifiedbootstate" = "green"
+"ro.boot.flash.locked" = "1"
+"ro.boot.vbmeta.device_state" = "locked"
+"ro.boot.veritymode" = "enforcing"
+"ro.debuggable" = "0"
+"ro.secure" = "1"
+
+[[apps]]
+package = "com.HoYoverse.hkrpgoversea"
+manufacturer = "OnePlus"
+brand = "OnePlus"
+marketname = "OnePlus 15"
+model = "PLK110"
+device = "OP60FFL1"
+product = "PLK110"
+name = "PLK110"
+fingerprint = "OnePlus/PLK110/OP60FFL1:16/BP2A.250605.015/B.15d779e_af8764_af8093:user/release-keys"
+build_id = "BP2A.250605.015"
+android_version = "16"
+sdk_int = 36
+gpu_renderer = "Adreno (TM) 840"
+gpu_vendor = "Qualcomm"
+gpu_vendor_id = "0x5143"
+gpu_device_id = "0x44030000"
+gpu_gl_version = "OpenGL ES 3.2 V@0840.0"
+force_denylist_unmount = true
+companion_resetprop = true
+
+[apps.custom_props]
+"ro.boot.verifiedbootstate" = "green"
+"ro.boot.flash.locked" = "1"
+"ro.boot.vbmeta.device_state" = "locked"
+"ro.boot.veritymode" = "enforcing"
+"ro.debuggable" = "0"
+"ro.secure" = "1"
